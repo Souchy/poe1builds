@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <PathOfBuilding>
-	<Build viewMode="TREE" targetVersion="3_0" pantheonMajorGod="None" pantheonMinorGod="None" characterLevelAutoMode="false" mainSocketGroup="1" level="91" ascendClassName="Pathfinder" className="Ranger" bandit="None">
+	<Build viewMode="CONFIG" targetVersion="3_0" pantheonMajorGod="None" pantheonMinorGod="None" characterLevelAutoMode="false" mainSocketGroup="1" level="91" ascendClassName="Pathfinder" className="Ranger" bandit="None">
 		<PlayerStat value="7321.37175" stat="AverageHit"/>
 		<PlayerStat value="7321.37175" stat="AverageBurstDamage"/>
 		<PlayerStat value="5.7967736597631" stat="Speed"/>
@@ -584,6 +584,30 @@ Implicits: 0
 			<ModRange id="1" range="0.5"/>
 			<ModRange id="2" range="0.5"/>
 			<ModRange id="3" range="0.5"/>
+		</Item>
+		<Item id="21">
+			Rarity: RARE
+Grim Scratch
+Imperial Skean
+Item Level: 70
+Quality: 20
+Sockets: W-W B
+LevelReq: 66
+Implicits: 0
+Rune Dagger
+41% increased Global Critical Strike Chance
++21 to Intelligence
++19% to Damage over Time Multiplier
+Adds 5 to 78 Lightning Damage to Spells
++1 to Level of all Chaos Spell Skill Gems
+{tags:attack,critical}{crafted}{range:0.5}(25-27)% increased Critical Strike Chance
+			<ModRange id="1" range="0.5"/>
+			<ModRange id="2" range="0.5"/>
+			<ModRange id="3" range="0.5"/>
+			<ModRange id="4" range="0.5"/>
+			<ModRange id="5" range="0.5"/>
+			<ModRange id="6" range="0.5"/>
+			<ModRange id="7" range="0.5"/>
 		</Item>
 		<ItemSet useSecondWeaponSet="false" id="1">
 			<Slot itemId="15" name="Weapon 1" itemPbURL=""/>
